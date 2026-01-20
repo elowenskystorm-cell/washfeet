@@ -1,0 +1,2 @@
+# washfeet
+auto washfeet
